@@ -1,0 +1,25 @@
+=== Flight Schedule ===
+[Domestic]      AI-202 | Lucknow -> Delhi | Base: Rs.4500 | Seats: 2
+[International] AI-905 | Delhi -> Dubai | Base: Rs.18000 | Seats: 1
+
+--- Confirmed E-Ticket ---
+PNR Number  : PNR1001
+Passenger   : Navneet Adarsh (2508580100031)
+Flight      : AI-202 (Lucknow -> Delhi)
+Seat Class  : Business
+Total Fare  : Rs.8600
+
+--- Confirmed E-Ticket ---
+PNR Number  : PNR1002
+Passenger   : Navneet Adarsh (2508580100031)
+Flight      : AI-905 (Delhi -> Dubai)
+Seat Class  : Economy
+Total Fare  : Rs.21500
+
+[Booking Error] No seats available on flight AI-905
+
+[Cancelled] 1 seat restored on flight AI-905.
+
+=== Flight Schedule ===
+[Domestic]      AI-202 | Lucknow -> Delhi | Base: Rs.4500 | Seats: 1
+[International] AI-905 | Delhi -> Dubai | Base: Rs.18000 | Seats: 1
